@@ -2,7 +2,7 @@
   <img src="assets/hero.svg" alt="Printmaker plate for MasFana: 98 own repos, 121 public, 184 stars, 78 followers, with Go, Rust, Kotlin, TypeScript, SvelteKit, Laravel, Python, C++, and Cloudflare stack." width="840">
 </p>
 
-I am `MasFana`, a computer science student in Indonesia who spends most of the day inside a Linux terminal with Podman containers, keyboard-driven TUI tools, and small Alpine or Cloudflare Workers boxes. Since November 2023 I have started 98 repositories of my own (121 public with forks, 184 stars across them) and finished a few dozen that still solve something daily.
+I am `MasFana`, a developer in Indonesia who spends most of the day inside a Linux terminal with Podman containers, keyboard-driven TUI tools, and small Alpine or Cloudflare Workers boxes. Since November 2023 I have started 98 repositories of my own (121 public with forks, 184 stars across them) and finished a few dozen that still solve something daily.
 
 My GitHub bio is "I Like Learning Something New OwO", which is still the loop: pick up a language, runtime, or paper by shipping an end-to-end tool for an actual nuisance, alongside anime-inspired bots and class toys. Everything deployed lives on [masfana.github.io](https://masfana.github.io), Indonesian study notes on web backends, mobile UI, computer vision, and thesis ideas live on [fana.my.id](https://fana.my.id), and small browser utilities sit at [tools.fana.my.id](https://tools.fana.my.id).
 
